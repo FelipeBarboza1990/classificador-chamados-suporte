@@ -1,0 +1,601 @@
+id,mensagem,categoria,ambigua
+1,"fala ai, a protecao anti ddos ta ativa? derrubaram de novo, urgente",ddos,False
+2,"Eae, fiz o pix ontem e até agora n liberou, vcs têm plano anual com desconto, meu server é o Lobos, vlw!!!",financeiro,True
+3,"fala aí, o boleto venceu, consigo gerar outro?, quais as formas de pagamento pra assinar, por favvor?",financeiro,True
+4,"Opa, o audio fica robotizado quando tem muita gente falando, o servidor e 123.242.123.218:9987, vlw!",conexao,False
+5,"Fala aí, tomamos ddos de novo, vou migrar pra outra hospedagem",ddos,True
+6,"bom dia, quero mudar o nome do servidor!",configuracao,False
+7,"Oi td bem?, o token de admin não funciona, me ajuda aí",configuracao,False
+8,"boa noite equipe, o servidor caaiu do nada, acho que é ataque, o server é 199.72.65.53:9987, agradeço!!!",ddos,False
+9,"Eae, ta vindo ataque de varios ips diferentes, a protecao anti ddos esta ativa? derrubaram de novo, sou do cla NI Gamers, agradeco??",ddos,False
+10,"boa noite equipe, ta vindo atauqe de vários ips diferentes, vou migrar pra outra hospedagem, sou do clã Lobos",ddos,True
+11,"Oa, o token de admin nao funciona, meu server e o Guild Fenix??",configuracao,False
+12,"Minha conexao com o ts cai a cada 30 minutos, so eu estou com lag, os outros tao normais, pedido #1356, aguardo...",conexao,False
+13,"fala ai, como dou permissao de admin para um amigo, meu servidor e o Os Brabos!",configuracao,False
+14,"Boa tarde, minha mensalidade aumentou sem aviso, o server é 191.151.64.224:9987, vlw!",financeiro,False
+15,"salve, o server foi bloqueado por falta de pagamento mas eu já paguei, obrigado",financeiro,False
+16,"bom dia, onde fcia o servidor, tem no Brasil, o plano tem protecao ddos incluida?, cliente desde 2025, valeu",comercial,False
+17,"Nao consigo criar canal, diz insufficient client permissions, aguarod retorno??",configuracao,False
+18,"boa noite, como dou permissao de admin para um amigo, tem desconto para pagar 3 meses adiantado, o servidor e 191.42.180.143:9987, tmj",configuracao,True
+19,por favor encerrem mihna conta,cancelamento,False
+20,"oi pessoal do suporte, só eu estu com lag, os outros estão normais, vlw!!!",conexao,False
+21,"esta vindo ataque de varios ips diferentes, o ip e 102.122.61.117:9987, tmj",ddos,False
+22,"Bom dia, fiz o pix ontem e ate agora nao liberou, tenho 10 slots, aguardo??",financeiro,False
+23,"como configuro o banner e o icone do servidor, esqueci como acessa o painel de controle, aguardo!",configuracao,False
+24,"a galera esta reclamando de delay na voz, cliente desde 2020, agradeco...",conexao,False
+25,"olá, caiu td no meio do campeonato, a galera ta reclamando de delay na voz, o ip é 155.167.87.25:9987, agradeço",ddos,True
+26,"Da pra testar antes de comprar, teenho 10 slots, obrigado",comercial,False
+27,"oi td bem?, qual a difreença entre os planos, vcs fazem preço pra comunidade grande, pedido #3919, por favor!",comercial,False
+28,"como faco pra cancelar a renovacao automatica, o serviidor e 150.215.106.228:9987, vlw",cancelamento,False
+29,"O token de adimn n funciona, como faço backup das configuraçções e dos canais, meu servidor é o BR Squad, agradeço...",configuracao,False
+30,"eae, o plano tem proteção ddos incluída?, o server é 144.208.37.237:9987",comercial,False
+31,"Opa, o audio fica robotizado quando tem muita gente falando, urgente?",conexao,False
+32,"boa tarde, quero cancelar por causa das quedas, o servidor e 131.36.190.242:9987?",cancelamento,False
+33,"O server demora mt para conectar, sou do clã Tropa RJ, aguardo retorno...",conexao,False
+34,"Olá, derrubaram o ts 5 vezes hoje, tmj",ddos,False
+35,"BOA NOITE EQUIPE, QUERO O ESTORNO DA COBRANÇA DUPLICADA, OBG?",financeiro,False
+36,"Oi, vou migrar pra outra hospedagem??",cancelamento,False
+37,"Bom dia, como configuro a mensagem de boas-vindas, obg??",configuracao,False
+38,"ola, paguei o boleto e o servidor ainda esta suspenso, obg!",financeiro,False
+39,o ts desconecta e reconecta sozinho??,conexao,False
+40,"a voz ta picotando muito, obrigado",conexao,False
+41,"boa noite equipe, perda de pacote alta no ts, uns 29%, o server sumiu da lista e ngm entra, pedido #2932, por favor",ddos,True
+42,"Opa, a fatura de R$ 19,00 n bae com o meu plano, por favor encerrem minha conta, o ip é 120.234.188.186:9987?",financeiro,True
+43,"Opa, o pagamento consta commo pendente no painel, o serrver é 129.78.70.129:9987, valeu?",financeiro,False
+44,"Salve, tem um tutorial?, tenho 20 slots, aguardo retorno!!!",configuracao,True
+45,"NÃO CONSIGO CONECTAR, APARECE FAILED TO CONNECT TO SERVER, VALEU??",conexao,False
+46,"opa, vcs têm plano anual com desconto, por favor...",comercial,False
+47,"Boa noie, vou migrar para outra hospedagem, preciso da nota fiscal do mes passado, o servidor e 117.132.231.94:9987, obg",cancelamento,True
+48,"Oi pessoal do suporte, o servidor sumiu da lista e ninguém entra, valeu",ddos,False
+49,"Oi pessoal do suporte, como dou permissao de admin pra um amigo, o server e 195.132.54.112:9987...",configuracao,False
+50,"quero mudar pra o plano maior, cliente desde 2024, aguardo retorno!",comercial,False
+51,"olá, vcs fazem preço pra comunidade grande, mandei o comprovante e ninguém deu baixa, o servior é 108.43.145.89:9987, tmj",comercial,True
+52,"Oi, como crio um grupo de server novo com icone, a voz ta picotando muito, agradeco",configuracao,True
+53,"BOM DIA, A FATURA VEIO COM VALOR DIFERENTTE DO CMBINADO, MEU SERVER E O BR SQUAD, AGUARDO!!!",financeiro,False
+54,"fala ai, flood de conexoes, varios clientes fake entrando, travando a voz na hora da partida, o server e 107.93.119.87:9987",ddos,True
+55,"boa noite, o ts desconecta e reconecta sozinho, meu server é o NI Gamers, urgente",conexao,False
+56,"oi pessoal do suporte, por favor encerrem minha conta, o cla acabou, pode desativar o ts, valeu",cancelamento,False
+57,"Opa, o ts desconecta e reconecta sozinho, sou do cla Os Brabos, aguardo",conexao,False
+58,"O cartaao foi recusado na renovacao, o server e 121.10.185.239:9987, me ajuda ai!!!",financeiro,False
+59,"oi pessoal do suporte, vocês têm plano anual com desconto, tem como aumentar os slots só por um fim de semana, pfv!",comercial,False
+60,"Fala aí, como configuro a mensagem de boas-vindas, como dou permissão de admin para um amigo, por favor??",configuracao,False
+61,"EAE, VOCES TEM PLANO ANUAL COM DESCONTO, O IP E 122.110.158.144:9987, AGRADECO!!!",comercial,False
+62,"FALA AI, O GRUPO DE MODERADOR N CONSEGUE MOVER NINGUEM, A VOZ TA PICOTANDO MUITO, O IP E 185.169.166.117:9987!!!",conexao,True
+63,"opa, como faço para cancelar a renovação automática, vou migrar pra outra hospedagem, pfv",cancelamento,False
+64,"salve, o áudio fica robotizado quando tem muita gente falando, agradeço!",conexao,False
+65,"A voz ta picotando muito, minha voz chega atrasada para os outros, sou do cla Lobos, aguardo retorno!!!",conexao,False
+66,"Oi td bem?, não consigo criar canal, diz insufficeint client permissions, por favor",configuracao,False
+67,"Fala aí, n quero renovar, vlw",cancelamento,False
+68,"Pode encerrar o plano no fim do mes, o grupo parou de jogar, quero cancelar a assinatura, tenho 50 slots, obg?",cancelamento,False
+69,"salve, o cartao foi recusado na renovacao, pedido #9146, tmj",financeiro,False
+70,"Olá, travando a voz na hora da partida, sou do clã BR Squad, agradeço...",conexao,False
+71,"Boa tarde, quero trocar a forma de pagamento para pix, fiz o pix ontem e ate agora n liberou, obrigado...",financeiro,False
+72,"a galera está reclamando de delay na voz, o ip é 142.103.66.88:9987, aguardo retorno...",conexao,False
+73,"Ola, a fatura veio com valor diferente do combinado, urgente!",financeiro,False
+74,"tem como aumnetar os slots só por um fim de semana, o plano tem proteção ddos incluída?, obg?",comercial,False
+75,"boa noite equipe, derrubaram o ts 4 vezes hoje, tenho 64 slots, aguardo??",ddos,False
+76,"boa noite, como crio um grupo de servidor novo com icone, voces revendem server pra parceiro, pfv...",configuracao,True
+77,"opa, pode mandar a segunda via do boleto?, o server é 114.230.190.200:9987, por favor!!!",financeiro,False
+78,"opa, o grupo parou de jogarr, quero canceelar a assinatura, tenho 20 slots, vlw?",cancelamento,False
+79,"como configuro o banner e o icone do servidor, sou do cla Guild Fenix, por favor??",configuracao,False
+80,"EAE, QUAL A DIFERENÇA ENTRE OS PLANOS, O BOETO VENCEU, CONSIGO GERAR OUTRO?, OBRIGADO",financeiro,True
+81,"boa tarde, quero mudar o nome do servidor, urgente??",configuracao,False
+82,"Oi, debitou no cartao mas a renovacao n foi confirmada, tenho 10 slots, tmj!",financeiro,False
+83,"oi tuo bem?, o cartao foi recusado na renovacao!",financeiro,False
+84,"boa tarde, preciso resetar as permissões q eu baguncei, sou do clã Tropa RJ",configuracao,False
+85,"oi pessoal do suporte, o boleto venceu, consigo gerar outro?, sou do clã Tropa RJ, pfv...",financeiro,False
+86,"o audio fica robotizado quando tem muita gente falando, aparece connection lost toda hora",conexao,False
+87,"desisto, cancela tudo, valeu",cancelamento,False
+88,"Ola, tem um tutoriall?!",configuracao,True
+89,"boa noite, quero cancelar e pegar o dinheiro de volta, o server caiu do ndaa, acho que e ataque, pedido #7280??",ddos,True
+90,"BOM DIA, QUERO CONTRATAR MAIS UM SERVER PARA O MEU OUTRO CLLA, COMO DEIXO UM CANAL SO PARA MEMBROS REGISTRADOS, CLIENTE DESDE 2022?",configuracao,True
+91,"Dá para testar antes de comprar, obrigado",comercial,False
+92,"oi pessoal do suporte, a fatura de R$ 19,00 não bate com o meu plano!!!",financeiro,False
+93,"Boa noite, n consigo conectar, aparece failed to connect to server, pedido #1964, obrigado",conexao,False
+94,"bom dia, vcs fazem preco para comunidade grande, urgente",comercial,False
+95,"paguei o boleto e o servidor ainda ta suspenso, o server foi bloqueado por falta de pagamento mas eu já paguei",financeiro,False
+96,"boa noite, fiz o pix ontem e até agora n liberou, vcs revendem server para parceiro, aguardo retorno?",comercial,True
+97,"opa, fico caindo do server toda hora, aparece connection lost toda hora, meu servidor e o BR Squad, tmj!!!",conexao,False
+98,"Boa tarde, nao consigo conectar, aparece failed to connect to server, pedido #3262, urgente",conexao,False
+99,"Eae, quero contratar maais um server pra o meu outro cla, o server e 119.31.156.253:9987, obg!",comercial,False
+100,"ping alto, 407ms, antes era 30, o server e 188.151.104.193:9987!!!",conexao,False
+101,"Oi pessoal do suporte, o clã acabou, pode desativar o ts, cliente desde 2026, vlw?",cancelamento,False
+102,"Boa noite equipe, derrubaram o ts 2 vezes hoje, pedido #4484, aguardo retorno...",ddos,False
+103,"Oi, desisto, cancela tudo, obg...",cancelamento,False
+104,"BOA NOITE, VCS REVENDEM SERVER PARA PARCEIRO, TEM DESCCONTO PRA PAGAR 12 MESES ADIANTADO, O IP É 118.7.186.196:9987, AGUARDO",comercial,False
+105,"nao vou mais usar, como eu cancelo, cliente desde 2023, obigado...",cancelamento,False
+106,"Eae, minha voz chega atrasada para os outros, tenho 25 slots, vlw",conexao,False
+107,"Boa noite equipe, perda de pacote alta no ts, uns 22%, flood de conexoes, varios clientes fake entrando, o ip e 147.78.242.18:9987, urgente!!!",conexao,True
+108,"oi, o server foi bloqueado por falta de pagamento mas eu ja paguei, o cartao foi recusado na renovacao, sou do cla Familia CS, aguardo retorno",financeiro,False
+109,"boa noiet equipe, n vou mais usar, como eu cancelo, cliente desed 2020?",cancelamento,False
+110,"Fala aí, como faço pra cancelar a renovação automática, n vou mais usar, como eu cancelo, o ip é 112.242.231.158:9987, valeu",cancelamento,False
+111,"ola, o ts desconecta e reconecta sozinho, minha voz chega atrasada para os outros, obrigado?",conexao,False
+112,"Boa noite, o server sumiu da lista e ngm entra, tenho 64 slots, obrigdo",ddos,False
+113,"boa noite, n consigo conectar, aparece failed to connect to server, minha voz chega atrasada pra os outros, sou do cla Tropa RJ??",conexao,False
+114,"todo mundo caiu ao mesmo tempo, o ts reinicia sozinho varias vezes por dia??",ddos,False
+115,"Vcs têm plano anual com desconto, qual a diferença entre os planos??",comercial,False
+116,"eae, aparece connection lst toda hora, o audio fica robotizado quando tem muita gente falando, sou do cla Tropa RJ, vlw",conexao,False
+117,"oi pessoal do suporte, como crio um grupo de server novo com ícone, obrigado?",configuracao,False
+118,"olá, fui cobrado duas vezes esse mês, pedido #1867, por favor",financeiro,False
+119,"Oi tudo bem?, o boleto venceu, consigo gerar outro?, pedido #7527, urgente",financeiro,False
+120,"Oi td bem?, o ts desconecta e reconecta sozinho, aguardo retorno",conexao,False
+121,"oi td bem?, o token de admin n funciona, como habilito o envio de arquivos no servidor, aguardo??",configuracao,False
+122,"oi tudo bem?, quero trocar a frma de pagamento pra pix!!!",financeiro,False
+123,"oláá, quero falar sobre a assinatura, o ip é 140.103.39.254:9987, agradeço?",cancelamento,True
+124,"Eae, o server demora muito pra conectar, o server é 118.179.158.248:9987?",conexao,False
+125,"salve, tem como aumentar os slots só por um fim de semana, o pagamento consta como penente no painell, aguardo...",financeiro,True
+126,"O SERVIDOR CAIU DO NADA, ACHO Q E ATAQUE, O SERVER FICA ON E OFF, MT INSTAVEL, POR FAVOR!",ddos,False
+127,"olá, quero o estorno da cobrança duplicada, pedido #7613, pfv",financeiro,False
+128,"o servidor está fora do ar, pedido #8197, obg",ddos,False
+129,"boa noite, so eu estou com lag, os outros tao normais?",conexao,False
+130,"eae, o server foi bloqueado por falta de pagamento mas eu ja paguei...",financeiro,False
+131,"Eae, pode mandar a segunda via do boleto?, quero trocar a forma de pagamento para pix, pedido #246",financeiro,False
+132,"como mexe nisso aqui, tmj??",configuracao,True
+133,"Bom dia, qunto fica??",comercial,True
+134,"boa noite, deu problema no ts de noov, sou do clã Os Brabos, obrigado...",ddos,True
+135,"eae, como faco para cancelar a renovacao automatica, cliente desde 2020, pfv...",cancelamento,False
+136,"eae, o server demora muito pra conectar, derrubaram o ts 2 vezes hoje, cliente desed 2022, por favor",conexao,True
+137,"salve, ping alto, 265ms, antes era 30, minha voz chega atrasada para os outros, sou do cla Os Brabbos, me ajuda ai",conexao,False
+138,"ea,e o grupo de moderador n consegue mover ninguem, n consigo criar canal, diz insufficient client permissions, aguardo retorno?",configuracao,False
+139,"Boa noite, minha voz chega atrasada para os outros, o server caiu do nada, acho q e ataque, me ajuda ai",conexao,True
+140,"Pode encerrar o plano no fim do msê, desisto, cancela tudo, tenho 64 slots, agradeço...",cancelamento,False
+141,"boa noite, aparece connection lost toda hora, aguardo retorno",conexao,False
+142,"Oi td bem?, qual a diferenca entre os planos, como crio um grupo de servidor novo com icone, o servre e 115.40.188.187:9987, obg",comercial,True
+143,"salve, da para testar antes de comprar, pedido #7039, por favor",comercial,False
+144,"Boa noite, perda de pacote alta no ts, uns 10%, como configuro o banner e o iocne do servidor, me ajuda ai!",conexao,True
+145,"Opa, fioc caindo do servidor toda hora, cliente desde 2025, tmj...",conexao,False
+146,"boa noite, o grupo parou de jogar, quero cacelar a assinatura, o painel mstra trafego mt alto, sou do cla Tropa RJ, pfv!!!",cancelamento,True
+147,"boa tarde, o painel mosta trafego muito alto, meu server e o NI Gamers...",ddos,False
+148,"boa noite equipe, caiu td no meio do campeonato, a voz está picotando muito, o server é 171.93.171.168:9987, obrigado...",conexao,True
+149,"oi tudo bem?, a galera esta reclamado de delaay na voz, o ip e 181.217.128.117:9987, obrigado!!!",conexao,False
+150,"Oi pessoal do suporte, preciso da nota fiscal do mês passado, meu server é o Os Brabos, vlw",financeiro,False
+151,"Oi pessoal do suporte, como configuro a mensagem de boas-vindas, como habilito o envio de arquivos no servidor, cilente desde 2023, agradeço!!!",configuracao,False
+152,"Ola, o pagamento consta cmoo pendente no painel, meu server e o Lobos, urgente",financeiro,False
+153,"Não consigo criar canal, diz insufficient client permissions, como configuro o banner e o ícone do servidor, o ip é 146.220.242.55:9987, obrigado...",configuracao,False
+154,"não ta bom o servidor, valeu!!!",conexao,True
+155,"Salve, flood de conexoes, varios clientes fake entrando, tenho 25 slots, tmj!",ddos,False
+156,"boa noite equipe, como dou permissao de admiin pra um amigo, perdi a privilege key do server admin, meu server e o Lobo,s tmj?",configuracao,False
+157,"bom dia, ta dando lag no server desde ontem, meu server e o Familia CS, vlw",conexao,False
+158,"Opa, como dou permissão de admin para um amigo, como faço backup das configurações e dos canais, agradeço?",configuracao,False
+159,"Oi, quero mudar o nome do servidor, urgente...",configuracao,False
+160,"olá, o plano tem proteção ddos incluída?, obrigado!!!",comercial,False
+161,"Oi tudo bem?, tneho interesse, obg",comercial,True
+162,"Eea, a voz está picotanod muito, só eu estou com lag, os outros tão normias, vlw!!!",conexao,False
+163,"Eae, a fatura de R$ 25,00 n baet com o meu plano, tem desconto pra pagar 12 meses adiantado, aguardo",comercial,True
+164,"N consigo conectar, aparece faied to connect to server, o ip é 171.108.5.164:9987, por favor?",conexao,False
+165,"salve, como cooloco senha num canal, como habilito o envio de arquivos no servidor, tenho 16 slots, obg",configuracao,False
+166,"POR FAVOR ENCERREM MINNHA CONTA, PEDIDO #2537, VALEU...",cancelamento,False
+167,"N tenho mais interesse no serviço, podem cancelar, n vou mais usar, como eu cancelo, aguardo??",cancelamento,False
+168,"boa tarde, preciso da nota fiscal do mes passado, me ajuda ai",financeiro,False
+169,"bom dai, o painel mostra tráfego mito alto, me ajuda aí??",ddos,False
+170,"Opa, está td travando aqui, sou do clã Guild Fênix, vlw!",conexao,True
+171,"Fala aí, caiu td no meio do campeonato, sou do clã NI Gamers, tmj?",ddos,False
+172,"fala aí, o clã acabou, pode desativar o ts, o server sumiu da lista e ngm entra, o servidor é 100.197.192.245:9987, tmj",ddos,True
+173,"Bom dia, da timeout quando eu tento entrar, valeu?",conexao,False
+174,"Qual a diferenca entre os planos, quais as formas de pagamento pra assinar, pedido #2929, obg...",comercial,False
+175,"Fala ai, a galera esta reclamando de delay na voz, preciso resetar as permissoes que eu baguncei, obrigado...",conexao,True
+176,"Oi pessoal do suporte, o pagamento consta como pendente no paainel, quais as formas de pagamento pra assinar, o server é 111.107.132.56:9987, vlw?",financeiro,True
+177,"Oi tuod bem?, a voz ta picotando muito, o servidr é 185.84.26.102:9987, por favor",conexao,False
+178,"OI TD BEM?, VOCÊS REVENDEM SERVIDOR PARA PARCEIRO, TEM COMO AUMENTAR OS SLOTS SÓ POR UM FIM DE SEMANA, URGENTE!!!",comercial,False
+179,"Oi, a galera esta reclamando de deay na voz, da timeout quando eu tento entrar?",conexao,False
+180,"Eae, o server está fora do ar, me ajuad aí?",ddos,False
+181,"MANDEI O COMPROVANTE E NGM DEU BAIXA, VALEU??",financeiro,False
+182,"Oi, não consigo criar canal, diz insufficient client permissions, meu server é o Família CS",configuracao,False
+183,"Oi pessoal do suporte, quero cancelar e pegar o dinheiro de volta, o ip e 181.123.103.198:9987, pfv!",cancelamento,False
+184,"Opa, tao derrubando nosso servidor, tenho 32 slots, urgente!",ddos,False
+185,"Perda de pacote alat no ts, uns 25%, o ip é 159.135.61.24:9987, pfv",conexao,False
+186,"BOA NOITE EQUIPE, SÓ EU ESTOU COM LAG, OS OUTROS TÃO NORMAIS, OBG",conexao,False
+187,"o boleto venceu, consigo gerar outro?, tenho 64 slots, pfv?",financeiro,False
+188,"oi pessoal do suporte, voces fazem preco para comunidade grande, preciso resetar as permissoes que eu baguncei, tenho 20 slots, pfv?",comercial,True
+189,"querro mudar o nme do servidor, por favor!",configuracao,False
+190,"oi td bem?, o grupo de moderador n consegue mover ninguem, por favor",configuracao,False
+191,"como habilito o envio de arquivos no servidor, sou do clã Família CS, vlw!",configuracao,False
+192,"oi, vou migrar para outra hospedagem, valeu??",cancelamento,False
+193,"não tenho mais interesse no serviço, podem cancelar, cliente desde 2023, vlw??",cancelamento,False
+194,"Oi, minha voz chega atrasada para os outros, tmj",conexao,False
+195,"mandei o comprovante e ninguém deu baixa, me ajuda aí!",financeiro,False
+196,"QUERO CANCELAR MEU SERVIDOR, TODO MUNDO CAIU AO MESMO TEMPO, CLIENTE DESDE 2025?",cancelamento,True
+197,"Oi td bem?, preciso da nota fiscal do mes passado, vou migrar pra outra hospedagem?",financeiro,True
+198,"Ola, minha conexao com o ts cai a cada 10 minutos, quero mudar o nome do servidor, meu servidor e o Tropa RJ, obg??",configuracao,True
+199,"BOM DA, SÓ EU ESTOU COM LAG, OS OUTROS TÃO NORMAIS, DÁ TIMEOUT QUANDO EU TENTO ENTRAR, TMJ!!!",conexao,False
+200,"Fico caindo do server toda hora, a voz está picotando muito, o sevrer é 184.53.170.35:9987, valeu??",conexao,False
+201,"O grupo parou de jogar, quero cancelar a assinatura, aguarod retorno?",cancelamento,False
+202,"Boa noite equipe, como deixo um canal so para membros registrados, tenho 50 slots, por favor",configuracao,False
+203,"bom dia, fico caindo do servidor toda hora, meu servidor é o BR Squad, aguardo?",conexao,False
+204,"PING ALTO, 457MS, ANTES ERA 30, SOU DO CLÃ FAMÍLIA CS...",conexao,False
+205,"onde fica o servidor, tem no Brasil, vocês têm plano anual com desconto, obrigado?",comercial,False
+206,"o ts desconecta e reconecta sozinho, minha voz chega atrasada pra os outros, pedido #4308, aguardo retorno",conexao,False
+207,"Boa tarde, mandei o comprovante e ninguém deu baixa",financeiro,False
+208,"boa tarde, dá timeout quando eu tento entrar, meu servidor é o Família CS, aguardo retorno?",conexao,False
+209,"Salve, n consigo criar canal, diz insufficient client perimssions, meu server e o Tropa RJ, aguardo retorno...",configuracao,False
+210,"o cartão foi recusado na renovação, pedido #4074, obrigado!",financeiro,False
+211,"Esta td travando aqui, aguardo retorno...",conexao,True
+212,"oi, deu problema no ts de novo, tenho 20 slots, urgente??",ddos,True
+213,"Fala ai, da timeout quando eu teno entrar, o server e 125.138.27.120:9987?",conexao,False
+214,"Opa, o server demora muito pra conectar!!!",conexao,False
+215,"ee, coomo dou permissão de admin para um amigo, pedido #4432, aguardo retorno",configuracao,False
+216,"FALA AI, QUERO MUDAAR O NOME DO SERVIDOR, VALEU",configuracao,False
+217,"Opa, como coniguro a mensagem de boas-vindas, como configuro o banner e o ícone do servidor, pedido #5769, tmj??",configuracao,False
+218,"ola, travando a voz na hora da partida, so eu estou com lag, os outros tao normais, por favor??",conexao,False
+219,"opa, nao tenho mais interesse no servico, podem cancelar, o ip e 127.146.210.141:9987, agradeco",cancelamento,False
+220,"boa noite equipe, o srevidor fica on e off, mt instavel, me ajuda ai?",ddos,False
+221,"eae, aceitam pix na contratção?, quero mudar o nome do servidor, tenho 64 slots...",comercial,True
+222,"oi td bem?, travando a voz na hora da partida, cliente desde 2026, agradeço!",conexao,False
+223,"OI TD BEM?, TOMAMOS DDOS DE NOVO, SO EU ESTOU COM LAG, OS OUTROS ESTAO NOMAIS, VALEU!!!",conexao,True
+224,"o ts desconecta e reconecta sozinho, obrigado!",conexao,False
+225,"Como crio um grupo de servidor novo com icone, a galera ta reclamando de delay na voz",conexao,True
+226,"oi tudo bem?, miinha voz chega atrasada para os outros, meu servidor é o Guilld Fênix??",conexao,False
+227,"oi td bem?, o plano tem proteção ddos incluída?, urgente??",comercial,False
+228,"Eae, ping alto, 529ms, antes era 30, está dando lag no servidor desde ontem, vlw...",conexao,False
+229,"boa noite equipe, instabilidade geral, ninguém consegue entrar, o server caiu do nada, acho que é ataque",ddos,False
+230,"BOA NOITE, VCS REVENDEM SERVER PARA PARCEIRO, OBRIGADO",comercial,False
+231,"Oi pessoal do suporte, o ts desconecta e reconecta sozinho, urgente",conexao,False
+232,"salve, só eu estou com lag, os outros estão normais!!!",conexao,False
+233,"oi, o audio fica robotizado quando tem muita gente falando, o ts reinicia sozinho varias vezes por dia!",ddos,True
+234,"opa, como configuro a mensagem de boas-vindas, como faço backup das configurações e dos canais, sou do clã BR Sqad, agradeço",configuracao,False
+235,"Quais as formas de pagamento para assinar, sou do cla Familia CS, vlw!!!",comercial,False
+236,"Fala aí, fico caindo do servidor tooda hora, pedido #5170, obg?",conexao,False
+237,"mandei o comprovante e ngm deu baixa, o seridor e 140.230.183.191:9987, valeu...",financeiro,False
+238,"Bom dia, preciso resetar as permissões que eu baguncei, tenho 25 slots, valeu!!!",configuracao,False
+239,"oi, esta vindo ataque de vrios ips diferentes, tmj?",ddos,False
+240,"O painel mostra trafego miuto alto, tao derrubando nosso servidor, tenho 16 slots, tmj...",ddos,False
+241,"Quero o estorno da cobranca duplicada, o ip e 197.54.124.20:9987, valeu",financeiro,False
+242,"Oi pessoal do suporte, o servidor fica on e off, mt instável!",ddos,False
+243,"salve, quero colocar um bot de musica, qual porta eu libero, o servidor e 172.66.108.221:9987, pfv",configuracao,False
+244,"Oi td bem?, o plano tem proteção ddos incluída?, meu servidor é o Família CS, urgente!!!",comercial,False
+245,"boa noite, o boleto venceu, consigo gerar outro?, tenho 50 slots, obg?",financeiro,False
+246,"fala ai, o grupo parou de jogar, quero cancelar a assinatura, pode encerrar o plano no fim do mes, tenho 25 slots!",cancelamento,False
+247,"Boa tarde, como faco para cancelar a rnovacao automatica, cliete desde 2021, pfv...",cancelamento,False
+248,"minha voz chega atrasada pra os outros, o servidor demora mt pra conectar, o ip é 189.5.83.128:9987, agradeço??",conexao,False
+249,"Fico caindo do servidor toda hora, pfv",conexao,False
+250,"OI PESSOAL DO SUPORTE, A FATURA DE R$ 35,00 NAO BAE COM O MEU PLANO, TEM DESCONTO PARA PAGAR 6 MESES ADIANTADO, OBG",comercial,True
+251,"SALVE, O SERVER TA FORA DO AR, AGUARDO RETORNO??",ddos,False
+252,"Boa tarde, o cartão foi recusado na renovação, tmj!!!",financeiro,False
+253,"Boa tarde, como mexe nisso aqui, o ip é 139.16.178.240:9987, aguardo retorno...",configuracao,True
+254,"opa, vou migrar pra outra hospedagem, obg",cancelamento,False
+255,"eae, dá timeout quando eu tento entrar, sou do clã Lobos, urgente",conexao,False
+256,"Olá, o token de admin não funciona, o ip é 107.70.60.247:9987, aguardo",configuracao,False
+257,"oi pessoal do suporte, o boleto venceu, consigo gerar outro?, meu server e o Tropa RJ, aguardo?",financeiro,False
+258,"oi, como deixo um canal so pra membros registrados",configuracao,False
+259,"quero contratar mais um servidor pra o meu outro clã, vcs revendem servidor pra parceiro, meu server é o Tropa RJ, valeu!!!",comercial,False
+260,"Olá, n consigo conectar, aparece failed to connect to server, me ajuda aí??",conexao,False
+261,"Fala aí, tomamos ddos de novo, pedido #7654",ddos,False
+262,"EAE, FIZ O PIX ONTEM E ATÉ AGORA NÃO LIBEROU, TMJ!",financeiro,False
+263,"Boa noite, vcs revendme servidor pra parceiro, tem como aumentar os slots só por um fim de semana, cliente desde 2024?",comercial,False
+264,"opa, o server fica on e off, mt instavel, caiu td no meio do campeonato, valeu??",ddos,False
+265,"Por favor encerrem minha conta, pfv!!!",cancelamento,False
+266,"boa tarde, da timeout quando eu tento entrar!",conexao,False
+267,"OI PESSOAL DO SUPORTE, E O MEU PAGAMENTO?, O SERVIDOR É 184.147.59.219:9987, AGUARDO RETORNO",financeiro,True
+268,"fala ai, preciso da nota fiscal do mes passado, o ip e 127.85.142.183:9987, urgente??",financeiro,False
+269,"salve, como habilito o envio de arquivos no servidor, pfv!",configuracao,False
+270,"opa, quero mudar pra o plano maior, como crio um grupo de server novo com ícone, o ip é 145.26.220.131:9987, aguardo?",comercial,True
+271,"olá, o cartão foi recusado na renovação, pedido #3932",financeiro,False
+272,"BOM DIA, PAGUIE O BOLETO E O SERVER AINDA TA SUSPENSO, CLIENTE DESDE 2021, PFV",financeiro,False
+273,"opa, como habilito o envio de arquivoos no servidor, me aujda aí??",configuracao,False
+274,"eae, quero fazer upgrade de 10 pra 20 slots, cliente desde 20024, aguardo",comercial,False
+275,"Boa tarde, como configuro a mensagem de boas-vindas, valeu",configuracao,False
+276,"BOA NOITE, O SERVER SUMIU DA LISTA E NGM ENTRA, POR FAVOR ENCERREM MINHA CONTA, VALEU",cancelamento,True
+277,"Oi pessoal do suporte, n consigo conectar, aparece failed to connect to server, o ts desconecta e reconecta sozinho, cliente desde 2024, pfv",conexao,False
+278,"Oi pessoal do suporte, quero saber dos planos, tenho 32 slots, pfv",comercial,True
+279,"fla ai, tem como aumentar os slots so por um fim de semana, fiz o pix ontem e ate agora n liberou, cliente desdde 2025, aguardo",comercial,True
+280,"mandei o comprovante e ninguem deu baixa, me ajuda ai?",financeiro,False
+281,"Oi pessoal do suporte, nao consigo conectar, aparece failed to connect to server, fico caindo do servidor toda hora, tenho 20 slots, me ajuda ai?",conexao,False
+282,"como faço pra cnacelar a renovação automática, agradeço!",cancelamento,False
+283,"Oi pessoal do suporte, o cartao foi recusado na renvoacao, a fatura de R$ 59,00 nao bate com o meu plano, meu servidor e o Os Brabos, pfv?",financeiro,False
+284,"Boa noite, voces revendem server pra parceiro, o ip e 195.85.250.44:9987, obrigado!",comercial,False
+285,"Boa noite, só eu estou com lag, os outros esão normais!!!",conexao,False
+286,"fala aí, vou migrar para outra hospedagem, tmj!!!",cancelamento,False
+287,"OI PESSOAL DO SUPORTE, VCS TÊM PLANO ANUAL COM DESCONTO, O SERVER É 102.49.117.249:9987",comercial,False
+288,"Tomamos ddos de novo, meu server é o Família CS",ddos,False
+289,"Fala ai, preciso resetar as permissoes q eu baguncei, quero mudar o nome do servidor, pedido #5582?",configuracao,False
+290,"boa noite equipe, minha voz chega atrasada pra os outros, ping alto, 240ms, antes era 30, o ip é 182.31.46.56:9987, aguardo retorno?",conexao,False
+291,"opa, poode encerrar o plano no fim do mês, o server caiu do nada, acho q é ataque, tenho 25 slots, aguardo...",ddos,True
+292,"BOM DIA, MANDEI O COMPROVANTE E NINGUÉM DEU BAIXA, OBG!!!",financeiro,False
+293,"Boa noite, o pagamento consta como pendente no painel, n vou mais usar, como eu cancelo",cancelamento,True
+294,"Oi, qeuro fazer upgrade de 32 pra 64 slots, como configuro o banner e o icone do servidor, o servidor e 136.182.39.158:9987?",configuracao,True
+295,"Opa, quero encerrar o contrato, quero cancelar e pegar o dinheiro de volta, cliente desde 2023, urgente...",cancelamento,False
+296,"Salve, o servidor caiu do nada, acoh que e ataque, o server fica on e off, muito instavel, pfv!!!",ddos,False
+297,"Olá, preciso resetar as permissões q eu bagunce,i o servidor é 150.130.154.24:9987, vlw...",configuracao,False
+298,"salve, todo mundo caiu ao mesmo tempo, o server e 195.113.131.229:9987?",ddos,False
+299,"Oi pessoal do suporte, so eu estou com lag, os outros tao normais, sou do cla BR Squad?",conexao,False
+300,"Oi, tem um tutorial?, tenho 50 slots??",configuracao,True
+301,"Boa noite equipe, quero trocar a forma de pagamento para pix, agraedço!",financeiro,False
+302,"Oi, quero o estorno da cobranca duplicada, a fatura de R$ 29,00 n bate com o meu plano, aguardo retorno",financeiro,False
+303,"Olá, quero contratar mais um servidor pra o meu outro clã, quero mudar pra o plao maior, urgente??",comercial,False
+304,"n consigo conectar, aparece fialed to connect to server, ping alto, 485ms, antes era 30, pedido #5532, agradeco",conexao,False
+305,"Oi pessoal do suporte, fico caindo do server toda hora, vlw?",conexao,False
+306,"Ola, tao derrubando nosso servidor, pedido #6385, pfv",ddos,False
+307,"flaa ai, quero cancelar por causa das quedas, aguardo!!!",cancelamento,False
+308,"fala aí, minha voz chega atrasada para os outros, o ip é 141.59.206.222:9987, urgente!!!",conexao,False
+309,"Oi, quero colocar um bot de musica, qual porta eu libero, sou do cla Tropa RJ...",configuracao,False
+310,"Olá, preciso da nota fiscal do mês passado, tem como aumentar os slots só por um fim de semnaa, o ip é 139.158.22.128:9987, vlw!",comercial,True
+311,"Boa noite equipe, o token de admin n funciona, sou do cla Lobos, obg?",configuracao,False
+312,"boa noite, quero mudar o nome do servidor, o token de admin n funciona, valeu??",configuracao,False
+313,"boa noite, o ts deconecta e reconecta sozinho, por favor",conexao,False
+314,"A fatura de R$ 25,00 nao bate com o meu plano...",financeiro,False
+315,"O boleto venceu, consigo gerar outro?, agradeço!",financeiro,False
+316,"oi td bem?, cmo faço backup das configurações e dos canais, por favor??",configuracao,False
+317,"oi td bem?, por favor encerrem minha conta, o servidor e 155.222.227.132:9987",cancelamento,False
+318,"Oi td bem?, o boleto venceu, consigo gerar outro?, minha mensalidade aumentou sem aviso, obrigado!",financeiro,False
+319,"Eae, um cara de outro clã ameaçou derrubar o ts e logo depois caiu, o painel mostra tráfego muito alto, aguardo retorno",ddos,False
+320,"boa tarde, está dando lag no server desde ontem, tenho 25 sloots, por favor!!!",conexao,False
+321,"Ola, como configuro a mensagem de boas-vindas, aguardo",configuracao,False
+322,"Oi pessoal do suporte, quero mudar pra o plano maior, valeu",comercial,False
+323,"boa noite equipe, minha voz chega atrasada para os outros, cliente desde 2021, tmj",conexao,False
+324,"como configuro a mensagem de boas-vindas, como deixo um canla só pra membros registrados, o ip é 118.63.178.24:9987, urgente",configuracao,False
+325,"opa, deu problema no ts de novo, o server e 189.72.5.83:9987, por favoor",ddos,True
+326,"como habilito o envio de arquivos no servidor, quero colocar um bot de musica, qual porta eu libero, valeu!!!",configuracao,False
+327,"boa noite, o áudio fica robotizado quando tem muita gente falando, o ip é 128.103.104.17:9987, aguardo retorno",conexao,False
+328,"salve, o server esta fora do ar!",ddos,False
+329,"mandei o comprovante e ngm deu baixa, tenho 16 slos, urgente...",financeiro,False
+330,"boa tarde, quero cancelar e pegar o dinheiro de volta, obrigado??",cancelamento,False
+331,"opa, pode encerrar o plano no fim do mês, o server é 146.90.241.213:9987, valeu...",cancelamento,False
+332,"Boa tarde, quanto custa um servidor de 10 slots",comercial,False
+333,"Ola, voces tem plano anual com desconto, preciso da nota fiscal do mes passado, tenho 25 slots, obrigado",comercial,True
+334,"opa, da para testar antes de comparr, meu servidor e o Famiilia CS, obg?",comercial,False
+335,"boa tarde, preciso resetar as permissoes que eu baguncei, obrigado",configuracao,False
+336,"opa, a voz ta picotando muito, como dou permissao de admin pra um amigo, tenho 20 slots, urgente?",conexao,True
+337,"tenhho interesse, cliente desde 2021, pfv",comercial,True
+338,"Oi tudo beem?, quanto cutsa um serer de 32 slots, cliente desde 2023, auardo...",comercial,False
+339,"Fala ai, duvida sobre a fatura, valeu",financeiro,True
+340,"oi td bem?, quais as formas de pagamento pra asssinar, sou do cla BR Squad??",comercial,False
+341,"BOM DIA, N TENHO MAIS INTERESSE NO SERVIÇO, PODEM CANCELAR, OBRIGADO",cancelamento,False
+342,"Boa noite, instabilidade geral, ninguém consegue entrar, pedido #7809, vlw",ddos,False
+343,"opa, como crio um grupo de server novo com ícone, pfv",configuracao,False
+344,"oi tudo bem?, da timeout quando eu tento entrar, derrubaram o ts 2 vezes hoje, meu server e o NI Gamers, agradeco!",conexao,True
+345,"Quero contratar mais um server para o meu outro cla, por favor!!!",comercial,False
+346,"Bom dia, está vindo ataque de vários ips diferentes, o painel mostra tráfego mt alto, meu server é o NI Gamers, valeu",ddos,False
+347,"dá timeout quando eu tento entrar, meu server é o NI Gamers, obrigado!!!",conexao,False
+348,"oi td bem?, fui cobrado duas vezes esse mes, meu servidor e o Lobos, obrigado",financeiro,False
+349,"bom dia, quais as formas de pagamento pra assinar, obg...",comercial,False
+350,"salve, esqueci como acessa o painel de controle, tenho 32 slots, pfv",configuracao,False
+351,"Fala ai, pode mandar a segnda via do boleto?, o cartao foi recusado na renovacao, cliente desde 2025, tmj...",financeiro,False
+352,"Bom dia, debitou no cartão mas a renovação não foi confrmada, mandei o comprovante e ngm deu baixa, o server é 126.56.168.34:9987",financeiro,False
+353,"instabilidade geral, ngm consegue entrar, o server caiu do nada, acho q é ataque, tenho 32 slots, aguardo retorno!",ddos,False
+354,"Opa, o plano tem proteção ddos incluída?, vlw",comercial,False
+355,"oi, quuero o estorno da cobranca duplicada, tenho 64 slots, obrigado",financeiro,False
+356,"fala aí, por faavor encerrem minha conta, pode encerrar o plaano no fim do mês",cancelamento,False
+357,"Salve, tem como aumentar os slots so por um fim de semana, o plano tem protecao ddos incluida?, meu servidor e o Familia CS",comercial,False
+358,"O pagamento consta como pendene no painel, sou do clã Família CS, por favor",financeiro,False
+359,"Boa noite, o pagamento consta como pendente no painel, paguei o boleto e o server ainda ta suspenso, meu server e o Familia CS, me ajuda ai!!!",financeiro,False
+360,"Boa noite, quero cancelar e pegar o dinheiro de volta, sou do clã Guild Fênix",cancelamento,False
+361,"oi pessoal do suporte, como configuro a mensagem de boas-vindas, o ip é 102.68.1.156:9987",configuracao,False
+362,"Opa, o pagamento cnosta como pendente no painel, fiz o pix ontem e ate agora n liberou, pedido #9470, me ajuda ai...",financeiro,False
+363,"SALVE, APARECE CONNECTION LOST TODA HORA??",conexao,False
+364,"fala aí, como habilito o envio de arquivos no servidor, quero mudar o nome do servidor, pedido #1947, tmj",configuracao,False
+365,"boa noite, vcs revendem server pra parceiro, sou do cla Lobos, urgente",comercial,False
+366,"perdi a privilege key do serevr admin, coo coloco senha num canal, pedido #2393, me ajuda aí?",configuracao,False
+367,"Salve, o grupo parou de jogar, quero cancelar a assinatura, o ip e 114.154.223.223:9987, aguardo retorno??",cancelamento,False
+368,"fala ai, o painel mostra trafego muito alto, meu server e o Os Brabos, urgente",ddos,False
+369,"Fala ai, como coloco senha num canal, preciso resetar as permissoes q eu baguncei?",configuracao,False
+370,"Como faço backup das configurações e dos canais, aguardo retorno",configuracao,False
+371,"boa tarde, tao derrubando nosso servidor, caiu tudo no meoi do campeonato, vlw",ddos,False
+372,"como crio um grupo de server novo com ícone, tem como aumentar os slots só por um fim de semana...",configuracao,True
+373,"boa noite, qual a diferenca entre os panos!!!",comercial,False
+374,"quais as formas de pagamento pra assinar, qual a difeenca entre os planos, o ip e 119.85.178.170:9987",comercial,False
+375,"fala ai, minha mensalidade aumentou sem aviso, sou do cla Tropa RJ, urgenet?",financeiro,False
+376,"Eae, aparece connection lost toda hora, o server é 198.183.234.180:9987, aguardo retorno...",conexao,False
+377,"OPA, A VOZ ESTÁ PICOTANDO MUITO, O IP É 199.247.238.112:9987, VALEU?",conexao,False
+378,"está dando lag no servidor desde ontem, sou do clã BR Squad, urgente?",conexao,False
+379,"Bom dia, travando a voz na hora da partida, pedido #1689, vlw!!!",conexao,False
+380,"Eae, como dou permissão de admin pra um amigo, obrigado",configuracao,False
+381,"O ts reinicia sozinho varias vezes por dia, sou do cla Guild Fenix, pfv?",ddos,False
+382,"Boa tarde, como deixo um canal so pra membros registrados, cliente desde 2024, me ajuda ai",configuracao,False
+383,"Fala aí, o áudio fica robotizado quando tem muita gente falando, o servidor caiu do nada, acho q é ataque, aguardo retorno...",conexao,True
+384,"salve, não consigo conectar, aparece failed to connect to server, o server é 143.179.3.47:9987, me ajuda aí",conexao,False
+385,"boa noite, o clã acabou, pode desativar o ts, fui cobrado duas vezes esse mês, o ip é 108.123.223.158:9987, obg?",financeiro,True
+386,"salve, onde fica o servidor, tem no Brasil, como coloco senha num canal, cliente desde 2024",configuracao,True
+387,"Boa noite, tomamos ddos de novo, o serivdor esta fora do ar",ddos,False
+388,"EAE, O BOLETO VENCEU, CNSIGO GERAR OUTRO?, VCS TEM PLANO ANUAL COM DESCONTO, SOU DO CLA LOBOS, AGUAROD?",financeiro,True
+389,"oi, como facco para cancelar a renovacao automatica, o server fica on e off, mt instave, meu server e o Os Brabos, pfv",cancelamento,True
+390,"fala aí, derrubaram o ts 5 vezes hoje, o server é 187.177.71.183:9987",ddos,False
+391,"Salve, dá timeout quando eu tento entrar, pedido #9180...",conexao,False
+392,"eae, paguei o boleto e o server ainda ta suspenso, o servidor é 179.151.87.134:9987, aguado...",financeiro,False
+393,"boa tarde, quero mduar o nome do servidor, como faço baackup das configurações e dos canais!",configuracao,False
+394,"N vou mais usar, como eu cancelo, o ip e 132.197.48.216:9987, urgente",cancelamento,False
+395,"Salve, tem desconto para pagar 6 meses adiantado, sou do cla Lobos, pfv?",comercial,False
+396,"Salve, o plano tem proteção ddos incluída?, me ajuda aí",comercial,False
+397,"paguei o boleto e o server ainda ta suspenso, mandei o comprovante e ngm deu baixa, aguardo rtorno...",financeiro,False
+398,"eae, o cla acabou, pode desativar o ts, tmj?",cancelamento,False
+399,"Salve, paguei o boleto e o server ainda ta suspenso, meu server é o Os Brabos, tmj??",financeiro,False
+400,"Boa tarde, o ts reinicia sozinho várias vezes por dia, tenho 10 slots, obrigado??",ddos,False
+401,"OPA, QUERO CANCELAR MEU SERVIDOR, TOMAMOS DDOS DE NOVO, O IP E 143.114.172.136:9987, POR FAVOR!",ddos,True
+402,"boa tarde, o token de admin n funiona, meu servidor é o Lobos",configuracao,False
+403,"Oi, tomamos ddos de novo, cliente dede 2025, me ajuda aí",ddos,False
+404,"Boa noite equipe, quero o estorno da cobranca duplicada, valeu...",financeiro,False
+405,"oi pessoal do suporte, como coloco senha num canal, o token de admin não funciona, o servidor é 135.112.131.171:9987, aguardo retorno...",configuracao,False
+406,"Oi td bem?, pode mandar a segunda via do boleto?, o ip e 104.117.130.102:9987...",financeiro,False
+407,"Oi, preciso resetar as permissões q eu baguncei, agradeço!!!",configuracao,False
+408,"oi, a fatura veio com valor diferente do combinado, o server e 178.198.226.156:9987, valeu...",financeiro,False
+409,"Opa, pode encerrar o plano no fim do mês, não qeuro renovar, cliente desde 2026, urgente!",cancelamento,False
+410,"Aceitam pix na contratação?, cliente desde 2025, urgente...",comercial,False
+411,"Fala aí, aceitam pix na contratação?, pfv",comercial,False
+412,"oi pessoal do suporte, o ts parou, vlw?",ddos,True
+413,"ola, tem desconto pra pagar 12 meses adiantado, cliente desde 2026, agradeco",comercial,False
+414,"Boa noite, travando a voz na hora da partida, meu servidor e o Familia CS, pfv!!!",conexao,False
+415,"Boa noite, como crio um grupo de servidor novo com icone, o grupo de moderador nao consegue movver ninguem",configuracao,False
+416,"O pagamento consta como pendente no painel, debitou no cartao mas a renovacao n foi confirmada, cliente desde 2021, pfv!!!",financeiro,False
+417,"Opa, onde fica o servidor, tem no Brasil, quero fazer upgrade de 16 pra 32 slots, cliente desde 2022, valeu",comercial,False
+418,"Oi pessoal do suporte, a galera está reclamando de delay na voz, travando a voz na hora da partida, cliente desde 2023...",conexao,False
+419,"Oi tudo bem?, como crio um grupo de server novo com icone, meu server e o NI Gamers",configuracao,False
+420,"fala aí, o ts reinicia sozinho várias vees por dia, o server fica on e off, mt instável, o server é 153.42.251.105:9987??",ddos,False
+421,"Ola, coom faco para cancelar a renovacao automatica, urgente?",cancelamento,False
+422,"vcs revendem server pra parceiro, o ip é 141.150.116.208:9987, pfv",comercial,False
+423,"Ola, qero o estorno da cobranca duplicada, o servidor foi bloqueado por falta de pagamento mas eu ja paguei, o server e 131.66.249.81:9987, por favor",financeiro,False
+424,"Bom dia, desisto, cancela tudo, tenho 16 slots, urgente??",cancelamento,False
+425,"Boa noite, todo mundo caiu ao mesmo tempo, obrigado",ddos,False
+426,"BOA TARDDE, O SERVER ESTÁ ESTRANHO HOJE, POR FAVOR??",ddos,True
+427,"OI, O TS DESCONECTA E RECONECTA SOZINHO, CLIENTE DESDE 2026, URGENTE??",conexao,False
+428,"olá, o servidor ta estranho hoje, valeu",ddos,True
+429,"quero trocar a forma de pagamento para pix, o ip e 164.184.244.66:9987!!!",financeiro,False
+430,"Boa noite, tenho interesse, aguardo",comercial,True
+431,"oi, da timeout quando eu tento enrtar, o ip e 172.215.187.140:9987, pfv...",conexao,False
+432,"fala ai, coom coloco sehna num canal, o audio fica robotiazdo quando tem muita gente falando, pedido #2758, obg?",configuracao,True
+433,"Tem um tutorial?, tenho 10 sltos, obg",configuracao,True
+434,"fico caindo do server toda hora, o servidor e 108.237.154.167:9987...",conexao,False
+435,"O servidor caiu do nada, acho que é ataque, vlw",ddos,False
+436,"eae, como coloco senha num canal, aceitam pix na contratação?, urgenet",configuracao,True
+437,"Como faco backup das configuracoes e dos canais, o ip e 116.203.245.169:9987, tmj!!!",configuracao,False
+438,"qual a diferença entre os planos, preciso da nota fiscal do mês passado, obg!!!",comercial,True
+439,"oi td bem?, so eu estou com lag, os outros tao normais, valeu??",conexao,False
+440,"Boa tarde, esta vindo ataque de varios ips diferentes, cliente desde 202,3 valeu?",ddos,False
+441,"oi pessoal do suporte, quanto custa um server de 64 slots, esqueci como acessa o painel de controle, pedido #2669, urgente",configuracao,True
+442,"oi, está dando lag no servidor desde ontem, valeu??",conexao,False
+443,"o grupo de moderador n conesgue mover ninguém, como deixo um canal só para membros registrados, valeu",configuracao,False
+444,"boa tarde, caiu tudo no meio do campeonato, pfv?",ddos,False
+445,"oi pessoal do suporte, como coloco senha num canal, quero colocar um bot de música, qual porta eu libero, o ip é 151.09.66.113:9987, agradeço",configuracao,False
+446,"BOM DIA, PODE MANDAR A SEGUNDA VIA DO BOLETO?, FUI COBRADO DUAS VEZES ESSE MÊS, OBG!!!",financeiro,False
+447,"boa noite, o server ta fora do ar, derrubaram o ts 4 vezes hooje, o servidor é 172.95.182.89:9987...",ddos,False
+448,"boa noite equipe, como configuro o banner e o icone do servre",configuracao,False
+449,"oi, por favor encerrem minha conta, o boleto venceu, consigo gerar outro?, o server é 133.76.222.216:9987, aguardo retorno",cancelamento,True
+450,"o servidor fiica on e off, mt instável, tenho 64 slots, aguardo retorno",ddos,False
+451,"como deixo um canal só pra membros registrados, o servidor demora muito pra conectar, vlw",conexao,True
+452,"o grupo parou de jogar, quero cancelar a assinatura, o ip e 199.2.48.71:9987, me ajuda ai!!!",cancelamento,False
+453,O PAGAMENTO CONSTA COMO PENDENTE NO PAINEL?,financeiro,False
+454,"Oi, quais as formas de pagamento pra assinar, cliente desde 2022, tmj...",comercial,False
+455,"O token de admin n funciona, como faco backup das configuracoes e dos canais, agradeco...",configuracao,False
+456,"fala aí, a proteção anti ddos ta ativa? derrubaram de novo, teenho 64 slots, urgente",ddos,False
+457,"oi pessoal do suporte, commo crio um grupo de server novo com icone, o server e 122.147.39.28:9987, vlw!",configuracao,False
+458,"Boa noite, debitou no cartao mas a renovacao n foi confirmada, sou do cla Guild Fenix, tmj!",financeiro,False
+459,"Como configuro o bannner e o ícone do servidor, tenho 10 slots, pfv??",configuracao,False
+460,"como faoc para cancelar a renovacao automatica, tenho 20 slots, agradeco!",cancelamento,False
+461,"Bom di,a o servidor demora mt para conectar, tomamos ddos de novo, aguardo",ddos,True
+462,"OI PESSOAL DO SUPORTE, O SERVIDOR FOI BLOQUEADO POR FALTA DE PAGAMENTO MAS EU JÁ PAGUEI, VLW...",financeiro,False
+463,"Salve, derrubaram o ts 3 vezes hoje, obrigado!!!",ddos,False
+464,"OI TUDO BME?, O PAGAMENTO CONSTA COMO PENDENTE NO PAINEL, PFV!!!",financeiro,False
+465,"quero o estorno da cobrança duplicada, o server é 125.142.25.246:9987, vlw!!!",financeiro,False
+466,"como faço pra cancellar a renovação automática, agradeço!",cancelamento,False
+467,"salve, tem desconto pra pagar 3 mesees adiantado, o plano tem protecao ddos incluida?, o ip e 174.120.34.211:9987, me ajuda ai??",comercial,False
+468,"Oi pessoal do suporte, ping alto, 491ms, antes era 30, cliente desde 2023!",conexao,False
+469,"oi, quero encerrar o contrato, tmj",cancelamento,False
+470,"boa tarde, dá pra testar antes de comprar, como crio um grupo de servidor novo com ícone, cliente desde 2024",comercial,True
+471,"olá, minha mensalidade aumentou sem aviso",financeiro,False
+472,"Oi td bem?, caui tudo no meio do campeonato, so eu estou com lag, os outros tao normais, aguardo retorno",conexao,True
+473,"oi pessoal do suporte, não quero renovar, cliente desde 2022, obrigaod??",cancelamento,False
+474,"boa noite, o plano tem proteção ddos incluída?, meu server é o Fmília CS, urgente...",comercial,False
+475,"oi, como coloco senha num canal, como configuro o banner e o icone do servidor, o ip e 150.56.142.146:9987, obg!!!",configuracao,False
+476,"Boa noite, só eu estou com lag, os outros tão normais, o server é 141.243.239.250:9987, aguardo retorno!",conexao,False
+477,"Oi pessoal do suporte, a proteção anti ddos ta ativa? derrubaram de novo, n quero renovar, vlw!",cancelamento,True
+478,"salve, preciso resetar as permissões q eu baguncei, o server é 112.155.171.116:9987, por favor??",configuracao,False
+479,"caiu tudo no meio do campeonato, da timeout quando eu tento entrar, o ip e 178.218.228.230:9987, por favor",conexao,True
+480,"Bom dia, preciso resetar as permissoes que eu baguncei, aparece connection lost toda hora!",configuracao,True
+481,"Boa tarde, como coloco senha num canal, tmj",configuracao,False
+482,"bom dia, paguei o boleto e o servidor ainda ta suspenso, obg",financeiro,False
+483,"Boa noite equipe, a galear ta reclamando de delay na voz, pfv",conexao,False
+484,"oi tudo bem?, a fatura veoi com valor diferente do combinado",financeiro,False
+485,"Eae, o server sumiu da lista e ninguém entra, sou do clã Guild Fênix",ddos,False
+486,"bom dia, n vou mais usar, como eu cancelo, o ip é 171.106.19.35:9987, valeu",cancelamento,False
+487,"boa noite equipe, n ta bom o servidor, cliente desde 2021, agradeço",conexao,True
+488,"eae, o server ta fora do ar, quero encerar o contrato, sou do clã Tropa RJ, me ajuda aí??",ddos,True
+489,"Fala ai, quero contratar mais um server pra o meu outro cla, quais as formas de pagamento para assinar, meu server e o Familia CS!",comercial,False
+490,"fala aí, minha voz chega atrasada para os outros, como faço backup das configurações e dos canais, cliente desdde 2024, tmj!!!",conexao,True
+491,Como coloco senha num canal!,configuracao,False
+492,"Eae, travando a voz na hora da parida, tenho 10 slots, obg!!!",conexao,False
+493,"boa tarde, quero colocar um bot de musica, qual porta eu libero, quero mudar para o plano maior, meu server e o Lobos, tmj!!!",configuracao,True
+494,"OI, QUANTO CUSTA UM SERVIDOR DE 25 SLOTS, TENHO 20 SLOTS, TMJ",comercial,False
+495,"oi pessoal do suporte, nao tenho mais interesse no servico, podem cancelar, tenho 20 slots",cancelamento,False
+496,"oi, tem como aumentar os slots só por um fim de semana, sou do clã Tropa RJ, vlw?",comercial,False
+497,"FALA AÍ, QUANTO CUSTA UM SERVER DE 50 SLOTS, O SERVIDOR É 113.40.90.72:9987??",comercial,False
+498,"boa noite, n consigo criar canal, diz insufficient client permissions, o server e 131.193.133.169:9987, vlw!",configuracao,False
+499,"Salve, sobre o pagamennto, vlw?",financeiro,True
+500,"Bom dia, a voz está picotando muito, a galera está reclamando de delay na vz, sou do clã Os Brabos, obrigado...",conexao,False
+501,"Oi td bem?, quanto custa um server de 32 slots, o ip e 130.137.19.23:9987, obrigado",comercial,False
+502,"Oi tudo bem?, n consigo criar canal, diz insufficient client permissions, meu server e o Os Brabos, vlw",configuracao,False
+503,"opa, a fatura veio com valor diferente do combinado, cliente desde 2026, obg??",financeiro,False
+504,"fala aí, estão derrubando nosso servidor, aparece connection lost todda hora, o server é 135.232.138.224:9987, pfv!!!",ddos,True
+505,"Oi td bem?, como dou permissao de admin pra um amigo, o grupo de moderador nao consegue mover ninguem!!!",configuracao,False
+506,"salve, o servidor caiu do nada, acho q é ataque, sou do clã NI Games!",ddos,False
+507,"mandei o comprovante e ngm deu baixa, qual a diferença entre os planos, sou do clã Os Brabos, tmj??",financeiro,True
+508,"Oi td bem?, dá pra testar antes de comprar, o server é 111.125.212.68:9987??",comercial,False
+509,"eae, o ts reinicia sozinho várias vezes por dia, o ip é 188.128.67.40:9987, agradeço!!!",ddos,False
+510,"Olá, o server fica on e off, muito instável, por favor",ddos,False
+511,"oi pessoal do suporte, so eu estou com lag, os outros tao normais, cliente desde 2023, pfv",conexao,False
+512,"Oi, vcs tem plano anual com desconto, pedido #6047, vlw",comercial,False
+513,"oi pessoal do suporte, o painel mostra tráfego muito alto, todo mundo caiu ao mesmo tempo, meu servidor é o Guild Fênix, valeu??",ddos,False
+514,"Boa noite, como faço backup das configurações e dos canais, o server é 196.88.82.3:9987, urgente",configuracao,False
+515,"bom dia, sobre o pagamento, valeu...",financeiro,True
+516,"boa noite, como coloco sennha num canal, valeu??",configuracao,False
+517,"salve, nao consigo criar canal, diz insufficient client permissions, esqueci como acessa o painel de controle, sou do cla NI Gamers, obg",configuracao,False
+518,"O grupo parou de jogar, quero cancelr a assinatura, o ts reinicia sozinho várias vezes por dia, pedido #7355, aguaro??",cancelamento,True
+519,"OLÁ, COMO CRIO UM GRUPO DE SERVIDOR NOVO COM ÍCONE, SOU DO CLÃ OS BRABOS, POR FAVOR!",configuracao,False
+520,"Como habilito o envio de arquivos no servidor, cliente desde 2023...",configuracao,False
+521,"quero fazer upgrade de 25 pra 50 slots, meu servidor é o Topa RJ, por favor??",comercial,False
+522,"oi tudo bem?, quero trocar a forma de pagamento para pix, sou do clã NI Gamers, valeu??",financeiro,False
+523,"Oi pessoal do suporte, coom crio um grupo de servidor novo com ícone, me ajuda aí",configuracao,False
+524,"Aparece connection lost toda hoora, o token de admin nao funciona, tenho 16 slots, valeu...",configuracao,True
+525,"tem como aumentar os slots so por um fim de semana, como configuro a mensagem de boas-vindas, tmj",comercial,True
+526,"oi, da pra testar anntes de comprar, tenho 16 slots, me ajuda ai??",comercial,False
+527,"BOA TARDE, SÓ EU ESTOU COM LAG, OS OUTROS TÃO NORMAIS, A GALERA ESTÁ RECLAMANDO DE DELAY NA VOZ, PFV??",conexao,False
+528,"boa noite equipe, sobre o pagamento, tenho 64 slots, obg??",financeiro,True
+529,"PERDI A PRIVILEGE KEY DO SERVER ADMI,N PRECISO RESETAR AS PERMISSÕES Q EU BAGUNCEI...",configuracao,False
+530,"Oi pessoal do suporte, quero cancelar e pegar o dinheiro de volta, fiz o pix onetm e até agora não liberou, cliente desde 2025, vlw!!!",financeiro,True
+531,"bom diia, minha voz chega atrasada pra os outros, meu servidor é o Giuld Fênix, valeu",conexao,False
+532,"Oi, mandei o comprovante e ngm deu baixa, pfv",financeiro,False
+533,"opa, como dou permissão de admin pra um amigo, meu servidor é o Lobos, aguardo retorno?",configuracao,False
+534,"boa noite, minha conexão com o ts cai a cada 5 minutos, meu server é o Lbos??",conexao,False
+535,"Qual a diferenca entre os planos, perdi a privilege key do server admin, cliente desde 2021, obrigado",configuracao,True
+536,"Boa noite, o grupo parou de jgar, quero cancelar a assinatura, me ajuda ai...",cancelamento,False
+537,"oi pessoal do suporte, a protecao anit ddos ta ativa? derrubaram de novo, quero cancelar e pegar o dinheiro de volta, pedido #5191, aguardo retorno??",cancelamento,True
+538,"Quero trocar a froma de pagamento para pix, pfv",financeiro,False
+539,"fala ai, vou migrar pra outra hospedagem, o server e 181.18.146.66:9987",cancelamento,False
+540,"Ola, por favor encerrem minha conta, pode mandar a segunda via do boleto?, pedido #7526, me ajuda ai!",cancelamento,True
+541,"oi, n consigo criar canal, diz insufficient client permissions!!!",configuracao,False
+542,"Preciso de ajuda com o servidor, agradeco...",configuracao,True
+543,"preciso da nota fiscal do mês passado, obg",financeiro,False
+544,"bom dia, quero colocar um bot de música, qual porta eu libero, quero fazer upgrade de 10 pra 20 slots!!!",configuracao,True
+545,"Opa, aceitam pix na contratação?, o token de admin n funciona??",configuracao,True
+546,"Oi td bem?, vcs tem plano anual com desconto, quas as formas de pagamento para assinar, pedido #1166...",comercial,False
+547,"Eae, vcs revendem servidor pra parceiro, o ip é 133.29.199.80:9987, pfv?",comercial,False
+548,"Perdi a privilege key do server admin, vcs tem plano anual com desconto, o ip e 103.36.204.229:9987, vlw",comercial,True
+549,"OLÁ, QUAL A DIFERENÇA ENTRE OS PLANOS, SOU DO CLÃ GUILD FÊNIX, AGRADEÇO?",comercial,False
+550,"Bom dia, derrubaram o ts 3 vezes hoje, o servidor caiu do nada, acho q e ataque, o servidor e 169.87.164.180:9987, por favor",ddos,False
+551,"ola, como configuro a mensagem de boas-vindas, o ip e 175.189.232.98:99887, obg...",configuracao,False
+552,"Oi, quero colocar um bot de musica, qual porta eu libero, o server e 128.134.89.87:9987?",configuracao,False
+553,"oi pessoal do suporte, aparece connection lost toda hora, perda de pacote alta no ts, uns 28%, aguardo?",conexao,False
+554,"opa, como crio um grupo de server novo com ícone, urgente?",configuracao,False
+555,"N conisgo criar canal, diz insufficient client permissions, tenho 32 slots, obrigado??",configuracao,False
+556,"boa noite equip,e quero mudar pra o plaon maior, a fatura de R$ 59,00 n bate com o meu plano, pedido #2959, tmj??",financeiro,True
+557,"boa noite, pode ecnerrar o plano no fim do mês, o server é 110.168.19.191:9987?",cancelamento,False
+558,"opa, onde fica o servidor, tem no Brasil, pedido #1740, aguardo retorno",comercial,False
+559,"BOA TARDE, MANDEI O COMPROVANTE E NGM DEU BAIXA, PEDIDO #2189, ME AJDA AÍ?",financeiro,False
+560,"oi pessoal do suporte, quero colocar um bot de musica, qual porta eu libero, o servidor e 102.64.79.89:9987!",configuracao,False
+561,"oi pessoal do suporte, flood de conexões, vários clientes fake entrando, fico caindo do server toda hora, agradeço??",conexao,True
+562,"Oi tudo bem?, minha conexao com o ts cai a cada 10 minutos, tenho 25 slots, pfv??",conexao,False
+563,"Fala aí, aparece connection lost toda hora, o servidor é 138.203.52.2:9987, tmj!!!",conexao,False
+564,"oi pessoal do suporte, quanto custa um servidor de 20 slots, meu server é o Guild Fnix, aguardo",comercial,False
+565,"O grupo de moderador não consegue mover ninguém, tem desconto pra pagar 6 meses adiantado, sou do clã Tropa RJ, vlw!",configuracao,True
+566,"fala ai, o server sumiu da lista e ninguem entra, pfv!!!",ddos,False
+567,"salve, so eu estou com lag, os outros tao normais, ta dando lag no server desde ontem, agradeco",conexao,False
+568,"eae, o server sumiu da lista e ngm entra, a galera está reclamando de delaay na voz, tenho 32 slots, me ajuda aí",conexao,True
+569,"eae, o pagamento consta como pendente no painel, poed mandaar a segunda via do boleto?, me ajuda aí...",financeiro,False
+570,"boa noite, quanto custa um server de 25 slots, o servidor foi bloqueado por falta de pagamento mas eu já paguei, sou do clã Família CS, aguardo retorno",financeiro,True
+571,"salvee, como habilto o envio de arquivos no servidor, o ip é 174.113.76.234:9987, aguardo",configuracao,False
+572,"boa noite equipe, dúvida sobre a fatura, o ip é 192.245.103.2066:9987??",financeiro,True
+573,"Oi tudo bem?, debitou no cartão mas a renovação não foi confirmada, pfv",financeiro,False
+574,"Boa noite, dá timeout quando eu tento entrar, o áudio fica robotizado quado tem muita gente falando, obg",conexao,False
+575,"Oi tudo bem?, o server fica on e off, muito instavel, o server ta fora do ar, tmj??",ddos,False
+576,"Salve, quero encerrar o contrato, o ip é 103.162.15.237:9987, aguardo retorno",cancelamento,False
+577,"Fla aí, n vou mis usar, como eu cancelo, quero encerrar o contrato, pedido #6180, agradeço",cancelamento,False
+578,"sobre meu plano, meu servidr e o NI Gamers, pfv!!!",cancelamento,True
+579,"Boa note equipe, como coloco senha num canal, só eu estou com laag, os outros estão normais, pedido #2922",configuracao,True
+580,"Oi, quero falar sobre a assinatura, o ip é 197.176.92.192:9987, pfv!",cancelamento,True
+581,"Bom dia, instabilidade geral, ngm consegue etrar, tenho 10 slots, me ajuda ai...",ddos,False
+582,"oi, quero o estorno da cobrança duplicada, o ip é 162.245.146.204:9987!!!",financeiro,False
+583,"oi, dá timeout quando eu tento entrar, a galera está reclamando de delay na voz, tenho 32 slots, vlw",conexao,False
+584,"fala ai, quero troocar a forma de paggamento pra pix, sou do cla Os Brabos, me ajuda ai!",financeiro,False
+585,"Oi, a galera ta reclamando de delay na voz, pfv!!!",conexao,False
+586,"Preciso da nota fiscal do mes passado, cliente desde 2023??",financeiro,False
+587,"Salv,e o token de admin nao funciona, quais as formas de pagamento pra assinar, sou do cla BR Squad, vleu...",comercial,True
+588,"BOM DIA, QUERO O ESTORNO DA COBRANÇA DUPLICADA, PFV!",financeiro,False
+589,"FALA AI, INSTABILIDADE GERAL, NGM CONSEGUE ENTRAR, SO EU ESTOU COM LAG, OS OUTROS TAO NORMAIS, POR FAVOR",conexao,True
+590,"Vcs tem plano anual com desconto, pedido #1163, obrigado",comercial,False
+591,"Salve, estao derrubando nosso servidor, o servidor sumiu da lista e ninguem entra, meu servidor e o Guild Fenix, tmj...",ddos,False
+592,O ts desconecta e reconecta sozinho?,conexao,False
+593,"fala aí, perda de pacote alta no ts, uns 111%, quero mudar o nome do servvidor, cliente desde 2021, aguardo retorno!!!",conexao,True
+594,"eae, mandei o comprovante e ninguém deu baixa, tem como aumentar os slots só por um fim de semana, pedido #5746, tmj",financeiro,True
+595,"Salve, quero contratar mais um server pra o meu outro cla, qual a diferenca entre os planos, tenho 20 slots",comercial,False
+596,"boa noite, dá pra testar antes de comprar, como dou permissão de admin pra um amigo, pfv!!!",comercial,True
+597,"bom dia, a fatura de R$ 25,00 n bate com o meu plano!",financeiro,False
+598,"Oi tudo bem?, a voz esta picotando muito, obrigado",conexao,False
+599,"bom dia, onde fica o servidor, tem no Brasil, quero o estorno da cobranca duplicada, o ip e 138.145.196.999:9987",comercial,True
+600,"Boa noite, paguei o boleto e o server ainda ta suspenso, pedido #8880, vlw...",financeiro,False

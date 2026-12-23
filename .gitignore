@@ -1,0 +1,14 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Modelo treinado: regenerado por python -m src.treinar
+models/
+
+# Configuração local do Streamlit
+.streamlit/secrets.toml
+
+# Segredos (o projeto não usa, mas por garantia)
+.env

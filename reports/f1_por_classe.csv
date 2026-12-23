@@ -1,0 +1,7 @@
+categoria,Regressão Logística,Naive Bayes,LinearSVC
+financeiro,0.8462,0.8889,0.8462
+conexao,0.9296,0.8889,0.9565
+configuracao,0.9508,0.9062,0.9508
+ddos,0.8718,0.8421,0.8421
+cancelamento,0.8824,0.8000,0.8333
+comercial,0.8372,0.8571,0.8182

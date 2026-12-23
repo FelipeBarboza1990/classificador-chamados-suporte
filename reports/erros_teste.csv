@@ -1,0 +1,17 @@
+id,mensagem,categoria,ambigua,prevista,confianca
+176,"Oi pessoal do suporte, o pagamento consta como pendente no paainel, quais as formas de pagamento pra assinar, o server é 111.107.132.56:9987, vlw?",financeiro,True,comercial,0.653
+518,"O grupo parou de jogar, quero cancelr a assinatura, o ts reinicia sozinho várias vezes por dia, pedido #7355, aguaro??",cancelamento,True,ddos,0.646
+372,"como crio um grupo de server novo com ícone, tem como aumentar os slots só por um fim de semana...",configuracao,True,comercial,0.558
+298,"salve, todo mundo caiu ao mesmo tempo, o server e 195.113.131.229:9987?",ddos,False,cancelamento,0.494
+270,"opa, quero mudar pra o plano maior, como crio um grupo de server novo com ícone, o ip é 145.26.220.131:9987, aguardo?",comercial,True,configuracao,0.665
+41,"boa noite equipe, perda de pacote alta no ts, uns 29%, o server sumiu da lista e ngm entra, pedido #2932, por favor",ddos,True,conexao,0.649
+438,"qual a diferença entre os planos, preciso da nota fiscal do mês passado, obg!!!",comercial,True,financeiro,0.602
+125,"salve, tem como aumentar os slots só por um fim de semana, o pagamento consta como penente no painell, aguardo...",financeiro,True,comercial,0.894
+594,"eae, mandei o comprovante e ninguém deu baixa, tem como aumentar os slots só por um fim de semana, pedido #5746, tmj",financeiro,True,comercial,0.811
+42,"Opa, a fatura de R$ 19,00 n bae com o meu plano, por favor encerrem minha conta, o ip é 120.234.188.186:9987?",financeiro,True,cancelamento,0.695
+578,"sobre meu plano, meu servidr e o NI Gamers, pfv!!!",cancelamento,True,financeiro,0.557
+267,"OI PESSOAL DO SUPORTE, E O MEU PAGAMENTO?, O SERVIDOR É 184.147.59.219:9987, AGUARDO RETORNO",financeiro,True,conexao,0.279
+548,"Perdi a privilege key do server admin, vcs tem plano anual com desconto, o ip e 103.36.204.229:9987, vlw",comercial,True,configuracao,0.552
+425,"Boa noite, todo mundo caiu ao mesmo tempo, obrigado",ddos,False,cancelamento,0.52
+233,"oi, o audio fica robotizado quando tem muita gente falando, o ts reinicia sozinho varias vezes por dia!",ddos,True,conexao,0.662
+276,"BOA NOITE, O SERVER SUMIU DA LISTA E NGM ENTRA, POR FAVOR ENCERREM MINHA CONTA, VALEU",cancelamento,True,ddos,0.542

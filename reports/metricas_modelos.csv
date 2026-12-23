@@ -1,0 +1,4 @@
+modelo,cv_acuracia_media,cv_f1_macro_media,cv_f1_macro_desvio,teste_acuracia,teste_f1_macro
+LinearSVC,0.9089,0.9071,0.0243,0.8867,0.8745
+Regressão Logística,0.8911,0.8832,0.0429,0.8933,0.8863
+Naive Bayes,0.8867,0.8782,0.0373,0.8733,0.8639
