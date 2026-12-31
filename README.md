@@ -1,5 +1,7 @@
 # Classificador de chamados de suporte
 
+[![Testes](https://github.com/FelipeBarboza1990/classificador-chamados-suporte/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/classificador-chamados-suporte/actions/workflows/tests.yml)
+
 Modelo de texto que lê a mensagem de um cliente de hospedagem de TeamSpeak 3, diz de qual assunto ela trata (6 categorias), define a prioridade por regras e sugere um modelo de resposta. Comparo três classificadores do scikit-learn (Regressão Logística, Naive Bayes e LinearSVC) sobre o mesmo TF-IDF, com validação cruzada e um conjunto de teste separado. O uso é por linha de comando ou por um app Streamlit que roda localmente.
 
 **Problema.** Desde 2020 eu atendo o suporte da TS3 Smart, minha empresa de hospedagem de servidores TeamSpeak 3 com proteção DDoS. As mensagens chegam pelo chat, escritas com pressa: "vc", "ta", sem acento, com erro de digitação, IP no meio do texto e, muitas vezes, dois assuntos juntos ("paguei o boleto e o server continua caindo"). Separar o que é pagamento, queda por ataque, problema de conexão ou dúvida de configuração, e decidir o que atender primeiro, é trabalho manual. Este projeto testa se um classificador simples dá conta dessa triagem e onde ele erra.
